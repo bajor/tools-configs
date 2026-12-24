@@ -4,6 +4,10 @@
 
 ### Changed
 
+- Add zshrc/aliases.zsh with clauderead, agyread and openread: Claude Code,
+  Antigravity CLI and OpenCode sessions that skip permission prompts but deny
+  file-edit tools, commits, pushes and GitHub Actions runs, built from one
+  shared list of denied commands.
 - Add the root iPad wallpaper, a black 1640 x 2360 PNG for an iPad Air 11"
   holding 8 Rex and 8 Neovim shortcuts. Each row draws the Ferris Sweep with
   its keys lit, naming the home-row letter to hold rather than a modifier this
